@@ -25,6 +25,7 @@ sudo apt install -y graphviz # graphing tools, including dot
 sudo apt install -y git-filter-repo # useful git tool for selectively filtering git history 
 sudo apt install -y shellcheck # https://www.shellcheck.net/ a shell script linter
 sudo apt install -y feh # set background image
+sudo apt install libnotify-bin # send notifications in scripts
 
 # archive
 # latex - i don't write much anymore, deprecated
