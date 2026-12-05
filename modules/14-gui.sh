@@ -11,7 +11,7 @@ flatpak install -y flathub org.chromium.Chromium
 flatpak install -y flathub md.obsidian.Obsidian
 flatpak install -y flathub us.zoom.Zoom  
 flatpak install -y flathub org.zotero.Zotero
-flatpak install -y flathub com.github.eneshecan.WhatsAppForLinux
+flatpak install flathub com.rtosta.zapzap
 
 flatpak install -y flathub com.discordapp.Discord
 # https://github.com/micahflee/torbrowser-launcher
